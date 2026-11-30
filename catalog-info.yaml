@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=https://json.schemastore.org/catalog-info.json
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: terraform-aws-onboarding
+  annotations:
+    backstage.io/source-location: url:https://github.com/tackle-io/terraform-aws-onboarding/
+    tackle.io/exposure: customer-facing
+    tackle.io/legacy-owner: pod-platform
+spec:
+  type: service
+  owner: pod-platform
