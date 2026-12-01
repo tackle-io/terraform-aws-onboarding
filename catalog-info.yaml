@@ -7,6 +7,13 @@ metadata:
     backstage.io/source-location: url:https://github.com/tackle-io/terraform-aws-onboarding/
     tackle.io/exposure: customer-facing
     tackle.io/legacy-owner: pod-platform
+  links:
+    - url: https://appdirect.slack.com/archives/C0BE1U6N1DE
+      title: "tackle.platform Alert Channel"
+      icon: alert
+    - url: https://us3.datadoghq.com/teams/fb29a85d-08aa-4649-a712-c01b3388e731/tackle-platform?section=on-call&window=rolling&from=on-call
+      title: "tackle.platform On-Call"
+      icon: chat
 spec:
   type: service
   owner: pod-platform
